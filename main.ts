@@ -34,7 +34,7 @@ const LATE_THRESHOLD = 0.002;
 const BREADTH_EXIT = 2 / 7;
 const MAX_SLIPPAGE_BPS = 1000;
 const PROBE_USD = 6;
-const FILL_PACE_PER_BAR = 1.25;
+const FILL_PACE_PER_BAR = 1.35;
 
 const history = new Map<string, number[]>();
 let fillsSeen = 0;
